@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+docker
+requests
+chromadb
+sentence-transformers
+matplotlib
+torch
+transformers
+datasets
+peft
