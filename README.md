@@ -1,4 +1,4 @@
-# Agentic Debugger
+# Self-Improving Agentic Debugger
 
 A self-improving AI agent that debugs Python and C++ code by running programs, analyzing runtime errors, applying fixes, and learning from past sessions.
 
